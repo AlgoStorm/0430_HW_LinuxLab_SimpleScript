@@ -1,0 +1,52 @@
+# =============================================
+# .gitignore for ShakespeareScript.sh Project
+# =============================================
+
+# Project-specific: Runtime artifacts created by ShakespeareScript.sh
+# (The script always creates these in ~/Shakespeare_project, but we ignore them
+#  in case the script is ever run from the repo root or paths change)
+Shakespeare_project/
+originals/
+backups/
+temp/
+
+# Generated files from the script
+*.log
+backup_log.txt
+greet.sh
+poem*.txt
+
+# =============================================
+# General ignores for any shell script / Linux project
+# =============================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Editor / IDE temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.temp
+
+# Logs and temporary output (extra safety)
+*.log
+nohup.out
+
+# Any other build or generated files
+*.o
+*.exe
+
+# =============================================
+# Git-specific
+# =============================================
+
+# Ignore the .git directory itself (never commit this)
+.git/
